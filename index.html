@@ -227,13 +227,10 @@ function mural(tex,cx,cy,cz,w,h,dir,fu=.5,fv=.5,flip=0){
   shape([20,fx,fy-off,fz,0,0,0,0,55,80,H,6]);shape([20,fx,fy+off,fz,0,0,0,0,55,80,H,6]);
  }
 }
-// 院墙影壁: exterior front (east wall) + pavilion (west wall, behind the tea pavilion)
-mural(0,7.86,-7.4,.88,5.0,1.4,'-x',.5,.30);
+// 凉亭后西院墙: pavilion image behind the tea pavilion.
+// (No building-facade murals at the gate, flanking the front door, or inside
+// the ground-floor living room — those walls keep their original material.)
 mural(2,-7.86,-5.92,.88,7.0,1.4,'+x',.5,.55);
-// 主楼正立面: courtyard image as twin scrolls flanking the front door + living-room end wall
-mural(1,-2.02,-.13,1.68,1.42,2.96,'-y',.20,.5);
-mural(1,2.02,-.13,1.68,1.42,2.96,'-y',.80,.5);
-mural(1,-.95,9.89,1.82,1.85,2.6,'-y',.5,.52);
 // 室外楼梯侧墙
 mural(10,6.24,-2.87,.90,2.62,1.48,'-x',.55,.55);
 // 二楼走廊两端墙: corridor image extends the walkway both ways
